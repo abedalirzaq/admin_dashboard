@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — PEA Automation Admin Dashboard</title>
+  <style>
+    :root {
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --primary: #0F172A;
+      --border: #E2E8F0;
+      --text: #0F172A;
+      --muted: #475569;
+      --subtle: #64748B;
+      --accent: #2563EB;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .header {
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+      padding: 24px 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--subtle);
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .nav-actions {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+    .btn {
+      display: inline-block;
+      padding: 8px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      border-radius: 6px;
+      text-decoration: none;
+      border: 1px solid #CBD5E1;
+      color: var(--primary);
+      background: var(--surface);
+    }
+    .btn-primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #FFFFFF;
+    }
+    .content {
+      padding: 28px;
+    }
+    .meta {
+      font-size: 13px;
+      color: var(--subtle);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 12px 16px;
+      margin-bottom: 24px;
+    }
+    h2 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--primary);
+      margin: 24px 0 8px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #F1F5F9;
+    }
+    p, li {
+      font-size: 14px;
+      color: var(--muted);
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 14px;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12.5px;
+      background: #F1F5F9;
+      color: var(--primary);
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+    .footer {
+      border-top: 1px solid var(--border);
+      background: var(--bg);
+      padding: 16px 28px;
+      font-size: 12.5px;
+      color: var(--subtle);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .footer a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div>
+        <div class="brand">PEA Automation — Admin Dashboard</div>
+        <h1>Privacy Policy</h1>
+      </div>
+      <div class="nav-actions">
+        <a class="btn" href="/terms">Terms of Service</a>
+        <a class="btn btn-primary" href="/">Sign In</a>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="meta">
+        <strong>Effective Date:</strong> December 18, 2026 &nbsp;|&nbsp;
+        <strong>Application URL:</strong> <a href="https://admin-dashboard.abedalirzaqmatary44.workers.dev/">https://admin-dashboard.abedalirzaqmatary44.workers.dev/</a> &nbsp;|&nbsp;
+        <strong>Operator:</strong> PEA Automation (Private Internal Console)
+      </div>
+
+      <h2>1. Overview and Scope</h2>
+      <p>
+        PEA Automation Admin Dashboard ("the Application") is a private internal administration and analytics console
+        operated exclusively by the application owner and explicitly authorized staff members. It is not a public
+        Software-as-a-Service (SaaS) product and does not accept public registrations or third-party user accounts.
+      </p>
+
+      <h2>2. Google APIs Accessed and Read-Only Purpose</h2>
+      <p>The Application connects to the following Google services strictly for internal operational reporting:</p>
+      <ul>
+        <li>
+          <strong>Google AdMob API (<code>https://www.googleapis.com/auth/admob.readonly</code>):</strong>
+          Used strictly in <strong>read-only</strong> mode via <code>accounts.networkReport:generate</code> to retrieve
+          and display estimated ad revenue, impressions, clicks, match rate, and observed RPM/eCPM for the owner's
+          authorized AdMob publisher account. The Application never modifies AdMob settings, ad units, mediation, or billing.
+        </li>
+        <li>
+          <strong>Google Analytics Data API (GA4):</strong>
+          Accessed server-side using a dedicated Google Cloud service account key to read aggregated app usage metrics
+          (active users, sessions, screen views, and event counts) for the owner's GA4 property.
+        </li>
+      </ul>
+
+      <h2>3. How Google Tokens and Data Are Stored and Used</h2>
+      <p>In accordance with the actual architecture of the codebase:</p>
+      <ul>
+        <li>
+          <strong>OAuth 2.0 Credentials &amp; Refresh Tokens:</strong> The Google OAuth Client ID, Client Secret,
+          AdMob Refresh Token, Publisher ID, and GA4 service account JSON key are stored exclusively on the owner's
+          private backend server environment (<code>backend/.env</code> and <code>backend/credentials/</code>),
+          which is excluded from version control and inaccessible to the public.
+        </li>
+        <li>
+          <strong>Short-Lived Access Tokens:</strong> During an authenticated request, the backend server exchanges the
+          Refresh Token in memory for a short-lived Google OAuth 2.0 access token. Access tokens are never persisted to
+          the PostgreSQL database, written to logs, or transmitted to the web browser.
+        </li>
+        <li>
+          <strong>No Persistent Database Storage of AdMob Revenue:</strong> AdMob earnings and GA4 report metrics are
+          fetched on demand from Google APIs and returned over authenticated API routes directly to signed-in
+          administrators. They are not persisted in the backend database or redistributed.
+        </li>
+        <li>
+          <strong>Internal Operational Database &amp; Session Storage:</strong> The private PostgreSQL database stores
+          only internal administrative data (managed app entries, admin tasks, activity logs, review notes, system
+          locale settings, and authorized admin credentials hashed with <code>scrypt</code>). Authenticated admin
+          sessions use HMAC-SHA256 signed tokens with a strict 5-hour expiration, stored locally in the administrator's
+          browser (<code>localStorage</code>) or desktop temporary file storage solely to maintain the active session.
+        </li>
+      </ul>
+
+      <h2>4. Data Protection and Access Control</h2>
+      <p>
+        All dashboard analytics, revenue endpoints, and administrative routes on the backend server are protected by
+        mandatory token authentication (<code>requireAuth</code>). Public visitors cannot access AdMob earnings,
+        Google Analytics reports, tasks, or internal operational records. Only this Privacy Policy
+        (<code>/privacy</code>), the Terms of Service (<code>/terms</code>), and the sign-in screen are publicly accessible.
+      </p>
+
+      <h2>5. Google API Services User Data Policy Compliance</h2>
+      <p>
+        The Application's use and transfer of information received from Google APIs adhere to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">
+          Google API Services User Data Policy
+        </a>, including the Limited Use requirements. Data retrieved from Google APIs is never sold, shared with
+        external third parties, used for advertising, or used to train machine learning or AI models.
+      </p>
+
+      <h2>6. Data Retention and Deletion</h2>
+      <p>
+        Since Google AdMob revenue and Analytics reports are queried on demand and not stored permanently in our
+        database, revoking OAuth access in the Google Account Security settings or deleting the Refresh Token from the
+        backend server immediately terminates all access to Google AdMob data. Admin sessions automatically expire
+        after 5 hours or immediately upon signing out.
+      </p>
+
+      <h2>7. Contact Information</h2>
+      <p>
+        For any privacy inquiries, access revocation requests, or security questions regarding this internal console,
+        please contact the owner at: <strong>abedalirzaqmatary12@gmail.com</strong>.
+      </p>
+    </div>
+
+    <div class="footer">
+      <span>© 2026 PEA Automation Admin Dashboard</span>
+      <div>
+        <a href="/privacy">Privacy Policy</a> &nbsp;•&nbsp;
+        <a href="/terms">Terms of Service</a> &nbsp;•&nbsp;
+        <a href="/">Sign In</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
